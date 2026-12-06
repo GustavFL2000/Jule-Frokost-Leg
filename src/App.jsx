@@ -9,7 +9,7 @@ function App() {
     const images = [
         {
             image: "avavav.png",
-            text: ""
+            text: "Duel: Spil en omgang land og by. Vinderen får 2 point til holdet"
         },
         {
             image: "avrøv.JPEG",
