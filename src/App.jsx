@@ -9,15 +9,15 @@ function App() {
     const images = [
         {
             image: "avavav.png",
-            text: ""
+            text: "Duel: Øl-curling. Skub en kapsel hen over bordet. Tættest på kanten uden at falde ned vinder. Plus 1 point til vinderen"
         },
         {
             image: "avrøv.JPEG",
-            text: ""
+            text: "Udfordring: Lav støvledansen. Plus 1 point for udførelse"
         },
         {
             image: "bardakriger.png",
-            text: "I har ramt spilmester martin. -1 point til det hold Normann er på :)"
+            text: "Bonanza: I har ramt spilmester martin. -1 point til det hold Normann er på :)"
         },
         {
             image: "desejedrenge.png",
@@ -29,7 +29,7 @@ function App() {
         },
         {
             image: "HANSPIK.jpg",
-            text: ""
+            text: "Udfordring: Uden at kunne se tegn en fra det andet hold. Dit eget hold skal gætte hvem du har tegnet. Plus 2 point for rigitgt gæt"
         },
         {
             image: "hrskidesen.png",
@@ -45,7 +45,7 @@ function App() {
         },
         {
             image: "julehold2.JPEG",
-            text: ""
+            text: "Udfordring: Smag 3 pilsner og gæt rigtigt. Point for hvert rigtige gæt"
         },
         {
             image: "kysse.png",
@@ -61,11 +61,11 @@ function App() {
         },
         {
             image: "SKIPPERNUMSEGØJ.jpg",
-            text: ""
+            text: "Udfordring: Spis chilli. Genneførelse plus 4 point, ikke gennemført minus 1 point"
         },
         {
             image: "valdetissemand.png",
-            text: ""
+            text: "Spørgsmål: Hvilken julekage er den ældste vi kender til. Plus 2 point"
         }
     ];
 
