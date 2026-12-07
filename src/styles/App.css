@@ -72,6 +72,7 @@ body{
     display: grid;
     grid-template-columns: repeat(5, 1fr);
     gap: 10px;
+    overflow: clip;
 }
 
 .Kort {
@@ -82,7 +83,7 @@ body{
 }
 
 .Kort:hover {
-    scale: 1.05;
+    scale: 1.02;
 }
 
 .KortIndhold {
